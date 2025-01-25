@@ -51,7 +51,7 @@ Destroys only one instance, which is the argument. Is an alias of BTools.Destroy
 ```lua
 LPI.BTools.ClonePart(part: BasePart)
 ```
-Clones any BasePart, is in capable of cloning regular instances.
+Clones any BasePart, is not capable of cloning regular instances.
 
 ### Kill()
 `🔵 Method` `⛏️ BTools`
